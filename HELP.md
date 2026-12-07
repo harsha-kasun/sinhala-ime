@@ -45,4 +45,4 @@
 
 - **App not typing Sinhala:** Check that the tray icon shows Sinhala Active, **Enable IME Hook** is turned on in Settings, and the current app is not listed under **Excluded Apps**.
 - **Launch at Windows Startup:** Toggle **Launch at Windows Startup** in Settings to register Sinhala IME in your user startup items.
-- **Support & Updates:** Visit [https://inovix.dev](https://inovix.dev) or [https://studio.eye2eye.cc/sinhala-ime](https://studio.eye2eye.cc/sinhala-ime).
+- **Support & Updates:** Visit [https://inovix.dev](https://inovix.dev) or [https://sinhalaime.inovix.dev](https://sinhalaime.inovix.dev).

@@ -9,7 +9,7 @@ Sinhala IME is a lightweight, low-latency desktop input method engine built with
 ## Direct Download
 
 - **Windows (x64):** [Download Sinhala-IME-Setup.exe (Latest)](https://github.com/harsha-kasun/sinhala-ime/releases/latest/download/Sinhala-IME-Setup.exe)
-- **macOS (Apple Silicon & Intel):** Coming soon — check [inovix.dev](https://inovix.dev) or [studio.eye2eye.cc/sinhala-ime](https://studio.eye2eye.cc/sinhala-ime)
+- **macOS (Apple Silicon & Intel):** Coming soon — check [inovix.dev](https://inovix.dev) or [sinhalaime.inovix.dev](https://sinhalaime.inovix.dev)
 
 ---
 
@@ -33,4 +33,4 @@ For step-by-step installation, Windows SmartScreen guidance, layout usage, short
 
 - **Developer:** Harsha Kasun
 - **Studio:** **Inovix** — [https://inovix.dev](https://inovix.dev)
-- **Official Download & Updates Page:** [https://studio.eye2eye.cc/sinhala-ime](https://studio.eye2eye.cc/sinhala-ime)
+- **Official Download & Updates Page:** [https://sinhalaime.inovix.dev](https://sinhalaime.inovix.dev)
